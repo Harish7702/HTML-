@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Form Details</title>
+</head>
+<body>
+	<h1>Course Registration Form</h1>
+	<form action="https://www.Harish.com/">
+		<fieldset>
+			<legend>Personal Details</legend>
+			<table>
+				<tr><td><label>First Name</label></td><td><input type="text" name="FN" placeholder="Ex:Harrish" size="15" pattern="[a-zA-Z]{3,8}"></td></tr>
+				<tr><td><label>Surname</label></td><td><input type="text" name="SN" placeholder="Ex:Gandikota" size="15"></td></tr>
+				<tr><td><label>Mobile Number</label></td><td><input type="tel" name="mob" placeholder="Ex:934-768-0919" size="15"></td></tr>
+				<tr><td><label>Email</label></td><td><input type="email" name="mail" placeholder="Ex:harish@gmail.com" size="15"></td></tr>
+				<tr><td><label>Password</label></td><td><input type="password" name="pwd" placeholder="minimum 5 character" size="15"></td></tr>
+				<tr><td><label>Confirmpassword</label></td><td><input type="password" name="cwpwd" placeholder="minimum 5 character" size="15"></td></tr>
+				<tr><td><label>DOB</label></td><td><input type="date" name="dob"></td></tr>
+				<tr><td><label>Gender</label></td><td><input type="radio" name="gender" value="M">Male<input type="radio" name="gender" value="F">Female<input type="radio" name="gender" value="C">Custome</td></tr>
+				<tr><td><label>Select Country</label></td>
+				<td><select name="country">
+					<option value="india">India</option>
+					<option value="usa">USA</option>
+					<option value="china">China</option>
+					<option value="germany">Germany</option>
+					<option value="pakistan">Pakistan</option>
+				</select></td></tr>
+				<tr><td><label>Upload Picture</label></td><td><input type="file" name="pic"></td></tr>
+				<tr><td><input type="Reset"></td></tr>
+			</table>
+		</fieldset>
+		<fieldset>
+			<legend>Course Details</legend>
+			<label>Select Course</label>
+			<select name="corse">
+				<option value="python">Python Full Stack</option>
+				<option value="java">Java Fuull Stack</option>
+				<option  value="Analytics">Data Analytics</option>
+			</select><br>
+			<label>Delivery Mode</label>
+			<input type="checkbox" name="mode1" value="O">Online<input type="checkbox" name="mode2" value="OFF">Offline<br>
+			<label>Comments</label><br>
+			<textarea rows="5"cols="38" placeholder="Type your message....."></textarea>
+		</fieldset>
+		<img src="Submit.PNG" height="75" width="75" type="input">
+	</form>
+</body>
+</html>
+ 
